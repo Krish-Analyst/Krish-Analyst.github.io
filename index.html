@@ -119,7 +119,7 @@
   .h2 { font-size: clamp(32px, 4.6vw, 60px); line-height: 1.04; font-weight: 800; letter-spacing: -.045em; color: var(--heading); }
 
 
-  .money { background: var(--surface); padding: 120px 0; }
+  .money { padding: 128px 0; }
   .money-g { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; align-items: start; }
   .money .sub { margin-top: 22px; font-size: 19px; line-height: 1.6; color: var(--body-ink); max-width: 26em; }
   .money .more { margin-top: 28px; display: grid; gap: 12px; justify-items: start; font-size: 17px; }
@@ -144,7 +144,7 @@
   .lx-form, .lx-done { margin-top: 24px; } .lx-input { border-color: var(--faint); }
   .lx-consent { font-size: 15px; color: var(--body-ink); }
 
-  .faq { padding: 0 0 128px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px 64px; align-items: start; }
+  .faq { padding: 128px 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px 64px; align-items: start; }
   .faq details { border-top: 1px solid var(--border); } .faq details:last-child { border-bottom: 1px solid var(--border); }
   .faq summary { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; font-size: 20px; line-height: 1.35; font-weight: 700; letter-spacing: -.015em; color: var(--heading); cursor: pointer; list-style: none; }
   .faq summary::-webkit-details-marker { display: none; }
@@ -153,12 +153,14 @@
   .faq details p { padding: 0 34px 24px 0; font-size: 18px; line-height: 1.65; color: var(--body-ink); }
   .faq a { color: var(--heading); text-decoration: underline; text-underline-offset: 3px; }
 
-  .end { background: var(--navy-card); color: var(--on-navy); }
-  .end .w { padding: 120px 0; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between; }
-  .end .h2 { color: var(--on-navy); font-size: clamp(38px, 6.4vw, 88px); } .end .tone { color: var(--on-navy-muted); }
-  .end .rx-btn { background: var(--on-navy); border-color: var(--on-navy); color: #111827; }
-  @media (hover: hover) { .end .rx-btn:hover { background: var(--on-navy-soft); color: #111827; } }
-  :root[data-theme="dark"] .end .rx-btn { background: #F3F4F6; }
+  .end .w { padding: 128px 0; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between; }
+  .end .h2 { font-size: clamp(38px, 6.4vw, 88px); }
+
+  /* sections alternate: black, white, black, white, black */
+  .ink, .homepage > nav { --bg: #0B0D12; --surface: #171A20; --text: #F3F4F6; --heading: #FFFFFF; --body-ink: #D1D5DB; --muted: #9CA3AF; --faint: #6B7280; --accent: #FFFFFF; --accent-hover: #D1D5DB; --on-accent: #111827; --border: #262A33; --tag-bg: #1F232B; --danger: #FCA5A5; --ring: rgba(243,244,246,.22); --nav-bg: #0B0D12; color-scheme: dark; }
+  .ink { background: var(--bg); color: var(--text); }
+  :root[data-theme="dark"] .money, :root[data-theme="dark"] .faq-band { background: #1A1E26; --border: #343A46; --faint: #7D8696; }
+  .homepage > footer { border-top-color: #262A33; }
 
   @media (max-width: 900px) {
     .money-g, .join, .faq { grid-template-columns: minmax(0, 1fr); }
@@ -167,7 +169,7 @@
   @media (max-width: 700px) {
     .hero { padding: 64px 0 80px; } .hero-b { margin-top: 24px; } .hero-b p { font-size: 18px; }
     .acts { width: 100%; } .acts .rx-btn { flex: 1 1 100%; }
-    .money { padding: 80px 0; } .join { padding: 88px 0; } .faq { padding-bottom: 88px; }
+    .money { padding: 80px 0; } .join { padding: 88px 0; } .faq { padding: 88px 0; }
     .end .w { padding: 80px 0; } .end .rx-btn { width: 100%; }
     .lx-btn { width: 100%; }
   }
@@ -192,13 +194,13 @@
   </div>
 </nav>
 <main id="content">
-<section class="w hero" aria-labelledby="ht">
+<section class="ink" aria-labelledby="ht"><div class="w hero">
   <h1 id="ht">Launch your first product <span class="tone">in 30 days.</span></h1>
   <div class="hero-b">
     <p>A free program for teenagers. One task a day, about 20 minutes, from a rough idea to something people can buy.</p>
     <div class="acts"><a class="rx-btn" href="/program/#day-1" data-start>Start day 1</a><a class="rx-btn quiet" href="#join">Join the June group</a></div>
   </div>
-</section>
+</div></section>
 
 <section class="money" aria-labelledby="mt">
   <div class="w money-g">
@@ -216,7 +218,7 @@
   </div>
 </section>
 
-<section id="join" class="w join" aria-labelledby="jt">
+<section id="join" class="ink" aria-labelledby="jt"><div class="w join">
   <div>
     <h2 class="h2" id="jt">Alone today, <span class="tone">or together in June.</span></h2>
     <ul>
@@ -243,14 +245,14 @@
       <span id="done-text">Your spot in the June 2027 group is saved. I'll email you the exact start date. Look for a confirmation from Krish at Rexyd, and check your spam folder if it isn't there. You don't have to wait: <a class="rx-link" href="/program/#day-1">day 1 is open now</a>.</span>
     </div>
   </div>
-</section>
+</div></section>
 
-<section class="w faq" aria-labelledby="ft">
+<section class="faq-band" aria-labelledby="ft"><div class="w faq">
   <h2 class="h2" id="ft">Before you start</h2>
   <div><details><summary>Is it really free?</summary><p>Yes. There’s nothing to pay and nothing to upgrade to. Your product might cost money to make, and you set that budget yourself in week 2.</p></details><details><summary>Do I need an idea first?</summary><p>No. Day 1 is writing down three rough ones, and day 2 helps you choose.</p></details><details><summary>Do I have to build a Shopify store?</summary><p>No. For a first product, one page and a payment link or order form is enough. If you end up with lots of orders you can move to a full shop later.</p></details><details><summary>What counts as a product?</summary><p>Anything people pay for: an object, a digital file like a study guide, or a service like editing or tutoring.</p></details><details><summary>What if I’m under 18?</summary><p>Tell a parent or guardian before you spend money or sell anything. Most payment services want an adult to hold the account, so you’ll need their help in week 3. Never post your address, school or phone number.</p></details><details><summary>What if nobody buys?</summary><p>Then you know something you didn’t know before, and it cost you 30 days instead of a year. Rexyd can’t promise you a sale, and you should be careful with anyone who does.</p></details><details><summary>Who’s behind it?</summary><p>Krish Panda, a student in Denmark who started a clothing brand at 15 and ran it on his own for seven months. <a href="/about/">Read why he made this</a>.</p></details></div>
-</section>
+</div></section>
 
-<section class="end" aria-labelledby="et">
+<section class="ink end" aria-labelledby="et">
   <div class="w"><h2 class="h2" id="et">Day 1 takes<br><span class="tone">ten minutes.</span></h2><a class="rx-btn" href="/program/#day-1" data-start>Start day 1</a></div>
 </section>
 </main>
