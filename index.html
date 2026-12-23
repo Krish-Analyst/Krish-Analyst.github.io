@@ -110,7 +110,7 @@
   :root[data-theme="dark"] .lx-done.is-ok strong { color: #6EE7A0; }
   :root[data-theme="dark"] .lx-done.is-ok span { color: #B7E8CB; }
   .w { width: var(--wide); margin: 0 auto; }
-  .hero { padding: 104px 0 72px; }
+  .hero { padding: 120px 0 128px; }
   .hero h1 { font-size: clamp(46px, 8.6vw, 124px); line-height: .98; font-weight: 800; letter-spacing: -.055em; color: var(--heading); }
   .tone { color: var(--muted); }
   .hero-b { display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between; margin-top: 40px; }
@@ -118,17 +118,6 @@
   .acts { display: flex; flex-wrap: wrap; gap: 12px; }
   .h2 { font-size: clamp(32px, 4.6vw, 60px); line-height: 1.04; font-weight: 800; letter-spacing: -.045em; color: var(--heading); }
 
-  .track { padding: 0 0 128px; }
-  .wks { display: grid; grid-template-columns: 7fr 7fr 7fr 7fr 2fr; gap: 14px; }
-  .wkc { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 4px; }
-  .wkg p { margin-top: 12px; font-size: 16px; line-height: 1.3; color: var(--heading); }
-  .wkg p strong { display: block; font-weight: 700; } .wkg p span { color: var(--muted); font-size: 14px; white-space: nowrap; }
-  .js .sweep .sq { opacity: 0; } .js .sweep.go .sq { opacity: 1; transition: opacity .25s ease calc(var(--i) * 22ms), background-color .2s ease, color .2s ease; }
-  .peek { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px 64px; margin-top: 56px; align-items: start; min-height: 170px; }
-  .peek .pd { font-size: 16px; color: var(--muted); font-weight: 500; }
-  .peek h3 { margin-top: 6px; font-size: clamp(26px, 3vw, 38px); line-height: 1.12; font-weight: 800; letter-spacing: -.035em; color: var(--heading); }
-  .peek .pp { font-size: 19px; line-height: 1.6; color: var(--body-ink); }
-  .peek .pa { margin-top: 16px; font-size: 17px; }
 
   .money { background: var(--surface); padding: 120px 0; }
   .money-g { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; align-items: start; }
@@ -172,17 +161,13 @@
   :root[data-theme="dark"] .end .rx-btn { background: #F3F4F6; }
 
   @media (max-width: 900px) {
-    .peek, .money-g, .join, .faq { grid-template-columns: minmax(0, 1fr); }
+    .money-g, .join, .faq { grid-template-columns: minmax(0, 1fr); }
     .money-g { gap: 48px; }
   }
   @media (max-width: 700px) {
-    .hero { padding: 56px 0 56px; } .hero-b { margin-top: 24px; } .hero-b p { font-size: 18px; }
+    .hero { padding: 64px 0 80px; } .hero-b { margin-top: 24px; } .hero-b p { font-size: 18px; }
     .acts { width: 100%; } .acts .rx-btn { flex: 1 1 100%; }
-    .wks { grid-template-columns: minmax(0, 1fr); gap: 22px; } .wkc { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
-    .wkg { display: flex; flex-direction: column-reverse; } .wkg p { margin: 0 0 8px; display: flex; justify-content: space-between; align-items: baseline; }
-    .sq { font-size: 15px; }
-    .peek { margin-top: 32px; min-height: 250px; gap: 14px; align-content: start; } .peek .pp { font-size: 18px; }
-    .track { padding-bottom: 88px; } .money { padding: 80px 0; } .join { padding: 88px 0; } .faq { padding-bottom: 88px; }
+    .money { padding: 80px 0; } .join { padding: 88px 0; } .faq { padding-bottom: 88px; }
     .end .w { padding: 80px 0; } .end .rx-btn { width: 100%; }
     .lx-btn { width: 100%; }
   }
@@ -212,14 +197,6 @@
   <div class="hero-b">
     <p>A free program for teenagers. One task a day, about 20 minutes, from a rough idea to something people can buy.</p>
     <div class="acts"><a class="rx-btn" href="/program/#day-1" data-start>Start day 1</a><a class="rx-btn quiet" href="#join">Join the June group</a></div>
-  </div>
-</section>
-
-<section class="w track" aria-label="The 30 days">
-  <div class="wks sweep" id="wks"><div class="wkg" style="--n:7"><div class="wkc"><a class="sq" href="/program/#day-1" data-day="1" aria-label="Day 1: Write down three ideas">1</a><a class="sq" href="/program/#day-2" data-day="2" aria-label="Day 2: Put them through four questions">2</a><a class="sq" href="/program/#day-3" data-day="3" aria-label="Day 3: Say it in one sentence">3</a><a class="sq" href="/program/#day-4" data-day="4" aria-label="Day 4: List five people who might buy">4</a><a class="sq" href="/program/#day-5" data-day="5" aria-label="Day 5: Ask the first two">5</a><a class="sq" href="/program/#day-6" data-day="6" aria-label="Day 6: Ask the other three">6</a><a class="sq" href="/program/#day-7" data-day="7" aria-label="Day 7: Keep it, change it or swap it">7</a></div><p><strong>Pick your idea</strong><span>Week 1</span></p></div><div class="wkg" style="--n:7"><div class="wkc"><a class="sq" href="/program/#day-8" data-day="8" aria-label="Day 8: List what one costs you">8</a><a class="sq" href="/program/#day-9" data-day="9" aria-label="Day 9: Look up the fees">9</a><a class="sq" href="/program/#day-10" data-day="10" aria-label="Day 10: Set your price">10</a><a class="sq" href="/program/#day-11" data-day="11" aria-label="Day 11: Check three competitors">11</a><a class="sq" href="/program/#day-12" data-day="12" aria-label="Day 12: Set a launch budget">12</a><a class="sq" href="/program/#day-13" data-day="13" aria-label="Day 13: Find your break-even">13</a><a class="sq" href="/program/#day-14" data-day="14" aria-label="Day 14: Show someone your numbers">14</a></div><p><strong>Do the numbers</strong><span>Week 2</span></p></div><div class="wkg" style="--n:7"><div class="wkc"><a class="sq" href="/program/#day-15" data-day="15" aria-label="Day 15: Pick a name">15</a><a class="sq" href="/program/#day-16" data-day="16" aria-label="Day 16: Make a simple logo">16</a><a class="sq" href="/program/#day-17" data-day="17" aria-label="Day 17: Make the real thing">17</a><a class="sq" href="/program/#day-18" data-day="18" aria-label="Day 18: Take three photos">18</a><a class="sq" href="/program/#day-19" data-day="19" aria-label="Day 19: Write your page">19</a><a class="sq" href="/program/#day-20" data-day="20" aria-label="Day 20: Put it online">20</a><a class="sq" href="/program/#day-21" data-day="21" aria-label="Day 21: Watch someone try to buy">21</a></div><p><strong>Look real</strong><span>Week 3</span></p></div><div class="wkg" style="--n:7"><div class="wkc"><a class="sq" href="/program/#day-22" data-day="22" aria-label="Day 22: Fix what confused them">22</a><a class="sq" href="/program/#day-23" data-day="23" aria-label="Day 23: Go live">23</a><a class="sq" href="/program/#day-24" data-day="24" aria-label="Day 24: Message your five people">24</a><a class="sq" href="/program/#day-25" data-day="25" aria-label="Day 25: Post it once, properly">25</a><a class="sq" href="/program/#day-26" data-day="26" aria-label="Day 26: Answer everyone">26</a><a class="sq" href="/program/#day-27" data-day="27" aria-label="Day 27: Ask ten more people">27</a><a class="sq" href="/program/#day-28" data-day="28" aria-label="Day 28: Change one thing">28</a></div><p><strong>Launch</strong><span>Week 4</span></p></div><div class="wkg" style="--n:2"><div class="wkc"><a class="sq" href="/program/#day-29" data-day="29" aria-label="Day 29: Push once more">29</a><a class="sq" href="/program/#day-30" data-day="30" aria-label="Day 30: Write down what happened">30</a></div><p><strong>Finish</strong><span>Days 29–30</span></p></div></div>
-  <div class="peek">
-    <div><p class="pd" id="pd">Day 1, 10 minutes</p><h3 id="pt">Write down three ideas</h3></div>
-    <div><p class="pp" id="pp">Anything you&#x27;ve thought about selling. It can be an object, a file or a service. Don&#x27;t judge them yet.</p><p class="pa"><a class="rx-link" id="pa" href="/program/#day-1">Open day 1</a></p></div>
   </div>
 </section>
 
@@ -300,29 +277,6 @@
   </div>
 </footer>
 <script>
-// The 30 squares: hover, tap or tab through them to read each day
-(function () {
-  var D = [{"t": "Write down three ideas", "m": 10, "p": "Anything you've thought about selling. It can be an object, a file or a service. Don't judge them yet.", "w": "Week 1"}, {"t": "Put them through four questions", "m": 15, "p": "Who has this problem? Would they pay for it? Can you deliver it within 30 days? Can you start with a small budget?", "w": "Week 1"}, {"t": "Say it in one sentence", "m": 10, "p": "Fill in the blanks: I make [what] for [who] so they can [why]. If you need a second sentence, the idea is still too big.", "w": "Week 1"}, {"t": "List five people who might buy", "m": 10, "p": "Real names, not types of people. At least two should be people who don't owe you a favour, because friends say yes to be kind.", "w": "Week 1"}, {"t": "Ask the first two", "m": 20, "p": "Send the message below, or ask in person. Don't explain or defend the idea. Write down exactly what they say.", "w": "Week 1"}, {"t": "Ask the other three", "m": 20, "p": "Same question, same words. The price they name matters as much as the yes.", "w": "Week 1"}, {"t": "Keep it, change it or swap it", "m": 15, "p": "Three or more would pay: keep going. Two: change the price or the offer, then ask again. None or one: take your second idea and repeat days 3 to 6.", "w": "Week 1"}, {"t": "List what one costs you", "m": 20, "p": "Everything it takes to make and deliver a single one: materials, packaging, shipping, printing. If it's a service, count the hours.", "w": "Week 2"}, {"t": "Look up the fees", "m": 15, "p": "Payment services, shop platforms and marketplaces usually keep a share of each sale. Get the current numbers from their own pricing pages, not from a video.", "w": "Week 2"}, {"t": "Set your price", "m": 15, "p": "Put your costs and fees into the calculator. Compare the result with the prices your five people named on days 5 and 6.", "w": "Week 2"}, {"t": "Check three competitors", "m": 20, "p": "Find three things your buyer could get instead. Write down the price and one thing yours does better. Being the cheapest doesn't count.", "w": "Week 2"}, {"t": "Set a launch budget", "m": 20, "p": "Add up samples, first stock and anything you need before the first sale. Then pick an amount you could lose without it hurting, and stay under it.", "w": "Week 2"}, {"t": "Find your break-even", "m": 10, "p": "Divide your launch budget by your profit per sale. That's how many you need to sell to get your money back. If it feels out of reach, lower the budget or raise the price.", "w": "Week 2"}, {"t": "Show someone your numbers", "m": 15, "p": "Pick someone who will argue with you. If you're under 18, make it a parent or guardian: most payment services want an adult to hold the account, so you need them on board before week 3.", "w": "Week 2"}, {"t": "Pick a name", "m": 20, "p": "Short, easy to say, easy to spell. Say it out loud to someone and ask them to type it. Search for it first so you aren't using someone else's.", "w": "Week 3"}, {"t": "Make a simple logo", "m": 30, "p": "Type the name in one good font and stop there. One evening at most. Nobody buys a first product because of the logo.", "w": "Week 3"}, {"t": "Make the real thing", "m": 45, "p": "One finished item, a complete file, or the service done once for someone. You can't photograph or sell something that only exists in your head.", "w": "Week 3"}, {"t": "Take three photos", "m": 20, "p": "Next to a window, on a plain background. One of the whole thing, one close up, one of it being used. For a service, show a before and after.", "w": "Week 3"}, {"t": "Write your page", "m": 20, "p": "Four things, in this order: what it is, who it's for, what it costs, how to buy. Use the sentence from day 3 as your headline.", "w": "Week 3"}, {"t": "Put it online", "m": 45, "p": "One page is enough. An order form or a payment link does the job, and you can move to a full shop once you have orders.", "w": "Week 3"}, {"t": "Watch someone try to buy", "m": 15, "p": "Hand your phone to someone who hasn't seen the page and say \"try to buy this\". Then stay quiet. Write down every place they stop.", "w": "Week 3"}, {"t": "Fix what confused them", "m": 20, "p": "Only the things that stopped someone from buying yesterday. Leave everything else alone.", "w": "Week 4"}, {"t": "Go live", "m": 15, "p": "Place one test order yourself, from start to finish. When it works, you're open.", "w": "Week 4"}, {"t": "Message your five people", "m": 20, "p": "They told you they'd pay, so tell them first. One message each, never a group text.", "w": "Week 4"}, {"t": "Post it once, properly", "m": 25, "p": "Post where your buyers already are. What it is, who it's for, the price, the link. Use your best photo.", "w": "Week 4"}, {"t": "Answer everyone", "m": 15, "p": "Reply to every question the same day. If someone was interested and went quiet, send one friendly follow-up. One, not three.", "w": "Week 4"}, {"t": "Ask ten more people", "m": 30, "p": "Directly, one at a time. This is the day that feels awkward, so it's the easy one to skip. Don't.", "w": "Week 4"}, {"t": "Change one thing", "m": 20, "p": "Sold one? Deliver it fast and ask what almost stopped them from buying. No sale yet? Change the photo, the price or the first line, but only one of them, so you know what worked.", "w": "Week 4"}, {"t": "Push once more", "m": 20, "p": "Post again, message the people who looked interested, and tell them it's your last day of the challenge. A real deadline is a good reason to write.", "w": "Final push"}, {"t": "Write down what happened", "m": 20, "p": "What you sold, what you earned, what you'd change. A launch with no sales and honest notes beats a perfect plan that never went live.", "w": "Final push"}];
-  var box = document.getElementById('wks'), sq = [].slice.call(box.querySelectorAll('.sq')), cur = 0;
-  var done = {}; try { done = (JSON.parse(localStorage.getItem('rx-program') || 'null') || {}).done || {}; } catch (e) {}
-  function el(i) { return document.getElementById(i); }
-  function show(n) {
-    if (n === cur) return; cur = n; var d = D[n - 1];
-    sq.forEach(function (s, i) { s.classList.toggle('is-now', i + 1 === n); s.classList.toggle('is-done', !!done[i + 1] && i + 1 !== n); });
-    el('pd').textContent = 'Day ' + n + ', ' + d.m + ' minutes'; el('pt').textContent = d.t; el('pp').textContent = d.p;
-    var a = el('pa'); a.textContent = 'Open day ' + n; a.href = '/program/#day-' + n;
-  }
-  sq.forEach(function (s, i) {
-    s.style.setProperty('--i', i);
-    s.addEventListener('focus', function () { show(i + 1); });
-    s.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(i + 1); });
-    // First tap previews the day, a second tap on the same square opens it. A mouse click opens it straight away.
-    s.addEventListener('pointerdown', function (e) { s._seen = e.pointerType === 'mouse' || cur === i + 1; });
-    s.addEventListener('click', function (e) { if (e.detail && !s._seen) { e.preventDefault(); show(i + 1); } });
-  });
-  var first = 1; for (var i = 1; i <= 30; i++) if (!done[i]) { first = i; break; }
-  show(first); requestAnimationFrame(function () { box.classList.add('go'); });
-})();
 // Profit example
 (function () {
   function el(i) { return document.getElementById(i); }
