@@ -159,7 +159,8 @@
   /* sections alternate: black, white, black, white, black */
   .ink, .homepage > nav { --bg: #0B0D12; --surface: #171A20; --text: #F3F4F6; --heading: #FFFFFF; --body-ink: #D1D5DB; --muted: #9CA3AF; --faint: #6B7280; --accent: #FFFFFF; --accent-hover: #D1D5DB; --on-accent: #111827; --border: #262A33; --tag-bg: #1F232B; --danger: #FCA5A5; --ring: rgba(243,244,246,.22); --nav-bg: #0B0D12; color-scheme: dark; }
   .ink { background: var(--bg); color: var(--text); }
-  :root[data-theme="dark"] .money, :root[data-theme="dark"] .faq-band { background: #1A1E26; --border: #343A46; --faint: #7D8696; }
+  .money, .faq-band { --bg: #FFFFFF; --surface: #F9FAFB; --text: #111827; --heading: #111827; --body-ink: #374151; --muted: #6B7280; --faint: #9CA3AF; --accent: #111827; --border: #E5E7EB; --danger: #B91C1C; --done: #D1D5DB; background: var(--bg) !important; color: var(--text); color-scheme: light; }
+  .homepage #theme-toggle { display: none; } /* this page looks the same in both themes */
   .homepage > footer { border-top-color: #262A33; }
 
   @media (max-width: 900px) {

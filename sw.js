@@ -1,7 +1,7 @@
 // Rexyd offline support.
 // Pages: network first (always fresh when online), cached copy when offline.
 // Styles, scripts and images: served from cache, refreshed in the background.
-const VERSION = 'rexyd-v24';
+const VERSION = 'rexyd-v25';
 const PRECACHE = [
   "/",
   "/about/",
