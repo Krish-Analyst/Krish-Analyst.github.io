@@ -1,7 +1,7 @@
 // Rexyd offline support.
 // Pages: network first (always fresh when online), cached copy when offline.
 // Styles, scripts and images: served from cache, refreshed in the background.
-const VERSION = 'rexyd-v22';
+const VERSION = 'rexyd-v23';
 const PRECACHE = [
   "/",
   "/about/",
@@ -16,16 +16,19 @@ const PRECACHE = [
   "/contact/",
   "/privacy/",
   "/terms/",
+  "/program/",
+  "/tools/idea-picker/",
   "/guides/",
   "/resources/",
   "/tools/discount-calculator/",
   "/tools/",
   "/tools/pricing-calculator/",
   "/tools/startup-cost-estimator/",
-  "/shared.css?v=16",
-  "/shared.js?v=9",
+  "/shared.css?v=17",
+  "/shared.js?v=10",
+  "/program.js?v=1",
   "/search-index.json",
-  "/fonts/schibsted-grotesk.woff",
+  "/fonts/schibsted-grotesk.woff2",
   "/favicon.png?v=7",
   "/apple-touch-icon.png?v=9",
   "/icons/icon-192.png",
@@ -53,7 +56,7 @@ self.addEventListener('fetch', (e) => {
         const copy = res.clone();
         caches.open(VERSION).then((c) => c.put(req, copy));
         return res;
-      }).catch(() => caches.match(req).then((hit) => hit || caches.match('/')))
+      }).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('/')))
     );
     return;
   }

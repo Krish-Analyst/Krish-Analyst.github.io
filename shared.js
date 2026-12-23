@@ -279,3 +279,13 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     document.querySelectorAll('.has-menu.open').forEach(function (li) { li.classList.remove('open'); li.querySelector('.menu-caret').setAttribute('aria-expanded', 'false'); });
   });
 })();
+
+// ---------- "Start day 1" button: picks up where the visitor left off ----------
+(function () {
+  try {
+    var st = JSON.parse(localStorage.getItem('rx-program') || 'null'); if (!st || !st.done) return;
+    var n = 0; for (var i = 1; i <= 30; i++) if (!st.done[i]) { n = i; break; }
+    if (n < 2) return;
+    document.querySelectorAll('[data-start]').forEach(function (a) { a.textContent = 'Continue with day ' + n; a.setAttribute('href', '/program/#day-' + n); });
+  } catch (e) {}
+})();
