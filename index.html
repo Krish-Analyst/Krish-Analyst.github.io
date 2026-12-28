@@ -135,6 +135,7 @@
   .out .big { font-size: clamp(48px, 7vw, 92px); line-height: 1; font-weight: 800; letter-spacing: -.05em; color: var(--heading); }
   .out p { margin-top: 12px; font-size: 18px; line-height: 1.55; color: var(--body-ink); min-height: 3.1em; }
   .out.loss .big { color: var(--danger); }
+  .out.gain .big { color: #15803D; }
 
   .join { padding: 128px 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px 64px; align-items: start; }
   .join ul { list-style: none; margin-top: 24px; font-size: 18px; line-height: 1.55; color: var(--body-ink); }
@@ -288,7 +289,7 @@
     var c = +el('sc').value, p = +el('sp').value, q = +el('sq').value, t = (p - c) * q;
     ['sc', 'sp', 'sq'].forEach(function (k) { var x = el(k); x.style.setProperty('--p', (x.value - x.min) / (x.max - x.min) * 100 + '%'); });
     el('oc').textContent = money(c); el('op').textContent = money(p); el('oq').textContent = q;
-    el('big').textContent = (t > 0 ? '+' : t < 0 ? '\u2212' : '') + money(t); el('out').classList.toggle('loss', t < 0);
+    el('big').textContent = (t > 0 ? '+' : t < 0 ? '\u2212' : '') + money(t); el('out').classList.toggle('loss', t < 0); el('out').classList.toggle('gain', t > 0);
     el('why').textContent = t > 0 ? 'You keep ' + money(p - c) + ' from every sale, before fees and shipping.' : t < 0 ? 'You lose ' + money(p - c) + ' on every sale, so selling more makes it worse.' : 'You work for nothing. Every sale only pays for itself.';
   }
   ['sc', 'sp', 'sq'].forEach(function (k) { el(k).addEventListener('input', run); }); run();
