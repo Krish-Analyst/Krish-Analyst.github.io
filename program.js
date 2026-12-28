@@ -42,7 +42,8 @@
   function open(i, scroll) {
     var d = $('day-' + i); if (!d) return;
     d.querySelector('details').open = true;
-    if (scroll) { d.scrollIntoView({ block: 'start' }); d.querySelector('summary').focus({ preventScroll: true }); }
+    // Focus goes to the row itself (no visible ring), so Tab carries on from here
+    if (scroll) { d.tabIndex = -1; d.focus({ preventScroll: true }); d.scrollIntoView({ block: 'start', behavior: 'instant' }); }
   }
   main.addEventListener('click', function (e) {
     var b = e.target.closest('.day-done');
@@ -111,5 +112,5 @@
 
   paint();
   var m = /^#day-(\d+)$/.exec(location.hash);
-  if (m) setTimeout(function () { open(+m[1], true); }, 0); else open(next() || 30, false);
+  if (m) open(+m[1], true); else open(next() || 30, false);
 })();

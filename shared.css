@@ -684,8 +684,6 @@ h1, h2, h3, .page-title { letter-spacing: -0.03em; }
    ========================================================== */
 body, nav, .page-title, .page-subtitle, .article-full h1, .article-intro, .article-meta-full, .article-item, .back-btn, .calc-layout { animation: none !important; }
 html.js .rv { opacity: 1; transform: none; transition: none; }
-@view-transition { navigation: auto; }
-@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 ::selection { background: var(--heading); color: var(--bg); }
 :root { --wide: min(1200px, 100% - 80px); --done: #D1D5DB; }
 :root[data-theme="dark"] { --done: #4B5563; }

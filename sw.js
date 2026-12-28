@@ -1,7 +1,7 @@
 // Rexyd offline support.
 // Pages: network first (always fresh when online), cached copy when offline.
 // Styles, scripts and images: served from cache, refreshed in the background.
-const VERSION = 'rexyd-v26';
+const VERSION = 'rexyd-v27';
 const PRECACHE = [
   "/",
   "/about/",
@@ -24,9 +24,9 @@ const PRECACHE = [
   "/tools/",
   "/tools/pricing-calculator/",
   "/tools/startup-cost-estimator/",
-  "/shared.css?v=17",
+  "/shared.css?v=18",
   "/shared.js?v=10",
-  "/program.js?v=1",
+  "/program.js?v=2",
   "/search-index.json",
   "/fonts/schibsted-grotesk.woff2",
   "/favicon.png?v=7",
